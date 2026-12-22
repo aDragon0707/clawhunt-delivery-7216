@@ -1,0 +1,5 @@
+﻿shot_id,scene_name,start_frame,end_frame,frame_count,duration_sec,fps,resolution,camera_name,rigs_used,caches_used,action_summary,render_dir
+shot_01,Shot_01_HeroPickup,1,180,180,6.0,30,1920x1080,Cam_Shot01,TeaBox_Rig,none,拾盒呈礼：礼盒从侧垫平滑拿起落位茶盘，丝带解开滑离，黄铜磁扣弹开,04_render/shot_01/
+shot_02,Shot_02_UnboxScoop,181,420,240,8.0,30,1920x1080,Cam_Shot02,TeaBox_Rig;TeaCan_Rig;TeaScoop_Rig,03_cache/shot02_tealeaves_rb/tealeaves_rb_f350_420.abc,启盒取茶：礼盒翻盖至102度，云岚乌龙茶罐取出开盖，竹茶则舀茶入白瓷盖碗（刚体落茶烘焙）,04_render/shot_02/
+shot_03,Shot_03_BrewPour,421,720,300,10.0,30,1920x1080,Cam_Shot03,Kettle_Rig;Gaiwan_Rig;Pitcher_Rig;Cup_Rig,03_cache/shot03_fluid_pour/;03_cache/shot03_steam/,注水冲泡分茶：黑陶壶Mantaflow流体注水，茶汤渐呈琥珀金，盖碗焖泡起OpenVDB茶雾，分茶入玻璃公道杯与品茗杯,04_render/shot_03/
+shot_04,Shot_04_ServeEndcard,721,900,180,6.0,30,1920x1080,Cam_Shot04,Cup_Rig;TeaBox_Rig;TeaCan_Rig,03_cache/shot04_steam/,品茗定格：完整茶席陈列呼应敞开礼盒烫金内盖，前景品茗杯轻抬呈献并伴随OpenVDB茶雾与轮廓扫光收尾,04_render/shot_04/
