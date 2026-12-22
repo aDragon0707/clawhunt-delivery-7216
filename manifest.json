@@ -1,0 +1,453 @@
+{
+  "schema_version": "1.0.0",
+  "project_name": "tea_gift_box_usage_demo",
+  "order_id": 7216,
+  "series_id": "BB-0593/2730",
+  "category": "商业广告类",
+  "topic": "茶叶礼盒｜使用过程演示：从拿起到完成一次使用",
+  "brand_design": "云岚茗茶 (YUNLAN RESERVE TEA) — 100% Original Fictional Brand",
+  "created_at": "2026-12-22T21:01:48+08:00",
+  "settlement_terms": {
+    "mode": "fixed_escrow",
+    "escrow_usd": 80.0,
+    "delivered_duration_sec": 30.0,
+    "total_frames": 900
+  },
+  "technical_specs": {
+    "blender_version": "5.0.0",
+    "blender_build": "hash a37564c4df7a, built 2025-11-18 11:06:54",
+    "render_engine": "CYCLES",
+    "device": "OPTIX GPU (NVIDIA GeForce RTX 3060 Laptop GPU)",
+    "resolution": "1920x1080",
+    "fps": 30,
+    "unit_system": "METRIC",
+    "unit_scale": 1.0,
+    "color_management": "AgX (Medium High Contrast)",
+    "render_sequence_format": "PNG 16-bit RGB (1920x1080), 1 subdir per shot (900 frames total)",
+    "external_post_production_used": false,
+    "post_production_software": "Blender 5.0.0 Built-in VSE (05_edit/tea_gift_box_vse_edit.blend) + FFmpeg 9.0.2 muxing",
+    "paid_plugins_required": false
+  },
+  "project_structure_mode": "Single .blend with 1 dedicated Scene per shot (4 Scenes total)",
+  "scenes": [
+    {
+      "name": "Shot_01_HeroPickup",
+      "frame_start": 1,
+      "frame_end": 180,
+      "fps": 30,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "engine": "CYCLES",
+      "view_transform": "AgX",
+      "camera": "Cam_Shot01",
+      "output_path": "//..\\04_render\\shot_01\\frame_"
+    },
+    {
+      "name": "Shot_02_UnboxScoop",
+      "frame_start": 181,
+      "frame_end": 420,
+      "fps": 30,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "engine": "CYCLES",
+      "view_transform": "AgX",
+      "camera": "Cam_Shot02",
+      "output_path": "//..\\04_render\\shot_02\\frame_"
+    },
+    {
+      "name": "Shot_03_BrewPour",
+      "frame_start": 421,
+      "frame_end": 720,
+      "fps": 30,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "engine": "CYCLES",
+      "view_transform": "AgX",
+      "camera": "Cam_Shot03",
+      "output_path": "//..\\04_render\\shot_03\\frame_"
+    },
+    {
+      "name": "Shot_04_ServeEndcard",
+      "frame_start": 721,
+      "frame_end": 900,
+      "fps": 30,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "engine": "CYCLES",
+      "view_transform": "AgX",
+      "camera": "Cam_Shot04",
+      "output_path": "//..\\04_render\\shot_04\\frame_"
+    }
+  ],
+  "armature_rigs": [
+    {
+      "name": "Cup_Rig",
+      "bones": [
+        "Cup_Root"
+      ],
+      "has_animation": true
+    },
+    {
+      "name": "Gaiwan_Rig",
+      "bones": [
+        "Gaiwan_Root",
+        "Gaiwan_Body",
+        "Gaiwan_Lid"
+      ],
+      "has_animation": true
+    },
+    {
+      "name": "Kettle_Rig",
+      "bones": [
+        "Kettle_Root",
+        "Kettle_Lid"
+      ],
+      "has_animation": true
+    },
+    {
+      "name": "Pitcher_Rig",
+      "bones": [
+        "Pitcher_Root"
+      ],
+      "has_animation": true
+    },
+    {
+      "name": "TeaBox_Rig",
+      "bones": [
+        "Box_Root",
+        "Box_Lid",
+        "Clasp_Tab",
+        "Ribbon_Root"
+      ],
+      "has_animation": true
+    },
+    {
+      "name": "TeaCan_Rig",
+      "bones": [
+        "Can_Root",
+        "Can_Lid",
+        "Inner_Plug"
+      ],
+      "has_animation": true
+    },
+    {
+      "name": "TeaScoop_Rig",
+      "bones": [
+        "Scoop_Root"
+      ],
+      "has_animation": true
+    }
+  ],
+  "baked_simulations": {
+    "shot_02_rigid_body": "03_cache/shot02_tealeaves_rb/tealeaves_rb_f350_420.abc (+ baked portable keyframes)",
+    "shot_03_mantaflow_liquid": "03_cache/shot03_fluid_pour/ (OpenVDB + BOBJECT mesh cache)",
+    "shot_03_mantaflow_steam": "03_cache/shot03_steam/ (OpenVDB gas cache)",
+    "shot_04_mantaflow_steam": "03_cache/shot04_steam/ (OpenVDB gas cache)",
+    "fluid_cache_verification": [
+      {
+        "object": "Sim_Shot03_FluidDomain",
+        "domain_type": "LIQUID",
+        "cache_directory": "//..\\03_cache\\shot03_fluid_pour",
+        "cache_files_found": 795
+      },
+      {
+        "object": "Sim_Shot03_SteamDomain",
+        "domain_type": "GAS",
+        "cache_directory": "//..\\03_cache\\shot03_steam",
+        "cache_files_found": 942
+      },
+      {
+        "object": "Sim_Shot04_SteamDomain",
+        "domain_type": "GAS",
+        "cache_directory": "//..\\03_cache\\shot04_steam",
+        "cache_files_found": 1302
+      }
+    ]
+  },
+  "final_video_ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "30.000000",
+        "nb_frames": "900"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "30.000000",
+        "nb_frames": "1408"
+      }
+    ],
+    "format": {
+      "duration": "30.000000",
+      "size": "44440183",
+      "bit_rate": "11850715"
+    }
+  },
+  "portability_verification": {
+    "tested_moved_path": true,
+    "missing_files_count": 0,
+    "non_relative_paths_count": 0,
+    "broken_libraries_count": 0,
+    "same_frame_rerender_mae": {
+      "shot_01": {
+        "frame": 90,
+        "pixel_mae_255": 0.0217
+      },
+      "shot_02": {
+        "frame": 300,
+        "pixel_mae_255": 0.0208
+      },
+      "shot_03": {
+        "frame": 478,
+        "pixel_mae_255": 0.0201
+      },
+      "shot_04": {
+        "frame": 830,
+        "pixel_mae_255": 0.0213
+      }
+    }
+  },
+  "rights_and_licensing": {
+    "originality": "100% original models, rigs, animations, procedural textures, baked caches, and synthesized audio",
+    "third_party_paid_assets": 0,
+    "rights_files": [
+      "rights/01_creation_and_chain_of_title.md",
+      "rights/02_third_party_assets_bom.csv",
+      "rights/03_license_and_attribution.md",
+      "rights/04_delivery_authorization.md"
+    ],
+    "attribution_required": false
+  },
+  "directory_summary": {
+    "01_project": {
+      "file_count": 2,
+      "total_bytes": 8443500
+    },
+    "02_assets": {
+      "file_count": 11,
+      "total_bytes": 30745411
+    },
+    "03_cache": {
+      "file_count": 3040,
+      "total_bytes": 940977907
+    },
+    "04_render": {
+      "file_count": 900,
+      "total_bytes": 8047030859
+    },
+    "05_edit": {
+      "file_count": 2,
+      "total_bytes": 193101
+    },
+    "06_audio": {
+      "file_count": 1,
+      "total_bytes": 5760044
+    },
+    "07_output": {
+      "file_count": 1,
+      "total_bytes": 44440183
+    },
+    "08_preview": {
+      "file_count": 13,
+      "total_bytes": 13709702
+    },
+    "rights": {
+      "file_count": 4,
+      "total_bytes": 6143
+    }
+  },
+  "key_file_hashes": {
+    "01_project/tea_gift_box_commercial.blend": {
+      "bytes": 4220864,
+      "sha256": "ba6b410b7121e5828fad0113b9d0e3e1dd5fe1d08173f989a16d833229374607"
+    },
+    "01_project/tea_gift_box_commercial.blend1": {
+      "bytes": 4222636,
+      "sha256": "02a42cc443ea9b6a026522b8dfe2b79a7aaa80d851107dfb437d9aee92db251f"
+    },
+    "02_assets/textures/rush_oat_albedo.png": {
+      "bytes": 4630154,
+      "sha256": "2792266d389b32944dc717bb69554b44073eda1a1ed4b5978a2ff8a8acec6fd2"
+    },
+    "02_assets/textures/rush_oat_height.png": {
+      "bytes": 2491489,
+      "sha256": "bfbaf51ad75b59fd25c07956fe6dc28b9400a9464a5761812ae147051f88538d"
+    },
+    "02_assets/textures/tea_box_lid_albedo.png": {
+      "bytes": 5661695,
+      "sha256": "3091dba736ec062a76fb08d1ae4d6534cddc4498daef304cccfadd2956a0e43b"
+    },
+    "02_assets/textures/tea_box_lid_bump.png": {
+      "bytes": 3098066,
+      "sha256": "f1e00c792f7dfcf7363c1493035f4f7be6d980e42e1d29cd79676829b5f4d340"
+    },
+    "02_assets/textures/tea_box_lid_gold_mask.png": {
+      "bytes": 71158,
+      "sha256": "5eae6dfa2f76acb18967c2ef767a4b774234943a158da9265ed4fe9000f1ad51"
+    },
+    "02_assets/textures/tea_box_lid_roughness.png": {
+      "bytes": 2258416,
+      "sha256": "dcd0259f8e8b4b144b102be0ea1294a42767e538e32e218331a1afda428cf7ea"
+    },
+    "02_assets/textures/tea_box_linen_albedo.png": {
+      "bytes": 5610914,
+      "sha256": "42da7cc63118003a3f42328f3b64815b878c78556b51769f6dfea7bd9e91ee5b"
+    },
+    "02_assets/textures/tea_box_linen_bump.png": {
+      "bytes": 3418620,
+      "sha256": "ee44f5f8b8ff68cb31bd8ed958faab908c762bf77103e490a44dd45a135ac82b"
+    },
+    "02_assets/textures/tea_caddy_label_albedo.png": {
+      "bytes": 1693146,
+      "sha256": "a1467ec28e2ae3252957d70f1410b616392ae6f3c7671e55a78a767a3c1b96d8"
+    },
+    "02_assets/textures/tea_caddy_label_bump.png": {
+      "bytes": 1808109,
+      "sha256": "10cd6009d00f0d9802bd9853f89979e2bfe63cbfb3709c932431b751e08816df"
+    },
+    "02_assets/textures/tea_caddy_label_gold_mask.png": {
+      "bytes": 3644,
+      "sha256": "214ec6d5557308a9050c14c720efbfe9d8a7a61a2810ae28fa2ec22334f689a4"
+    },
+    "05_edit/tea_gift_box_vse_edit.blend": {
+      "bytes": 110226,
+      "sha256": "f5d9dd9888b70a21008a798b6018be16eb60701a76a0ff33c1514f1e48974130"
+    },
+    "05_edit/tea_gift_box_vse_edit.blend1": {
+      "bytes": 82875,
+      "sha256": "d6f4f1903c2a1bfae602dfd41136dd338f1fd14468b269fe2ffb6bd2de79c32e"
+    },
+    "06_audio/tea_ceremony_bgm_sfx.wav": {
+      "bytes": 5760044,
+      "sha256": "fbe4af5a7df376118666a7327c658beb1cab6638b9d675cb754165c5bb55f289"
+    },
+    "07_output/tea_gift_box_usage_demo_30s.mp4": {
+      "bytes": 44440183,
+      "sha256": "7b0e9ea9478e595ff94014e7772f169a5dc65ca6c25495fc2006687193120d88"
+    },
+    "08_preview/contact_sheet_overview.png": {
+      "bytes": 2078621,
+      "sha256": "7cb290dbd56aab42203d9169ea8cadb8766ec0da090bf96037a5abc7f7d48b44"
+    },
+    "08_preview/contact_sheet_shot_01.png": {
+      "bytes": 776036,
+      "sha256": "6174754c9d5f71d7bdd1dbc6e2b4fad592b717862ec1f368309c33e48f259fa7"
+    },
+    "08_preview/contact_sheet_shot_02.png": {
+      "bytes": 771928,
+      "sha256": "0f89c66610eaa5a78fb21d89195eac60087d3264b2e7f13a3230ccf78e7239e7"
+    },
+    "08_preview/contact_sheet_shot_03.png": {
+      "bytes": 826363,
+      "sha256": "53bf000fc3ee69f1036d24afa6b30d4d720e0cee85df2678f9ef76d8ba36aa25"
+    },
+    "08_preview/contact_sheet_shot_04.png": {
+      "bytes": 889063,
+      "sha256": "279250fcfbdb7d6c011cec6f6438c3b1e3dceb74175006effc906fb1e2ec09f2"
+    },
+    "08_preview/preview_shot_01.mp4": {
+      "bytes": 977858,
+      "sha256": "e7aed85fcd48e5507b53c254827a9c4cd49ce990d302ef6a00121f794798fbe5"
+    },
+    "08_preview/preview_shot_02.mp4": {
+      "bytes": 1326629,
+      "sha256": "8f409072c1983da4c29813b0b998f897c6441494aa1d05d57e4147f89cd1626e"
+    },
+    "08_preview/preview_shot_03.mp4": {
+      "bytes": 1887984,
+      "sha256": "fd3b8e0f2104e58fc28888e25494e00368851440c1217f7802aae921bac54df8"
+    },
+    "08_preview/preview_shot_04.mp4": {
+      "bytes": 1095608,
+      "sha256": "f84805d8af7a4a02b7be7f9e762abe68cd199f568f7070f40658442e0c7a3a66"
+    },
+    "08_preview/render_verify_shot_01.png": {
+      "bytes": 750847,
+      "sha256": "2a9770ae2dbbf5215802eafbe9e1a83ac1b5e7435cefc881f3d669a49ca6e1f6"
+    },
+    "08_preview/render_verify_shot_02.png": {
+      "bytes": 743389,
+      "sha256": "f974dc1690e6e1bff41b8733359b532accbb63c0777f1c6c59e4aa1db64a8c0b"
+    },
+    "08_preview/render_verify_shot_03.png": {
+      "bytes": 764700,
+      "sha256": "324634cef727fc28d9e7c662e40d6911f59680c96d86199b8f2b1ee51d0a4da2"
+    },
+    "08_preview/render_verify_shot_04.png": {
+      "bytes": 820676,
+      "sha256": "d3b52cf3f466f18f53d3581b3eebaf32550e6d5f32dfa9180a11e7b2d00ca4c9"
+    },
+    "rights/01_creation_and_chain_of_title.md": {
+      "bytes": 1659,
+      "sha256": "183a3777bbfcd493ffd1a1dac0cc2fb2325a40e298376f3ee7bc01c12512f24f"
+    },
+    "rights/02_third_party_assets_bom.csv": {
+      "bytes": 2172,
+      "sha256": "7ae5f9b67918fda59bb51362af67662b8ffa33a0c8df13d66dbfe3d85b741951"
+    },
+    "rights/03_license_and_attribution.md": {
+      "bytes": 822,
+      "sha256": "64f6d015d8ffab8f7731a18bf67eaaaf5a037eca774367c1e531ed96c627c485"
+    },
+    "rights/04_delivery_authorization.md": {
+      "bytes": 1490,
+      "sha256": "c3fbb4d96b887e7908f58bc922be34f84e02b25bba903a89238bbf809f5a9a29"
+    },
+    "shotlist.csv": {
+      "bytes": 1251,
+      "sha256": "7bd067ec0678dc9a66a432e6b00f17af480ff958f879f3296f9c46a43e64de6e"
+    },
+    "04_render/shot_01/frame_0001.png": {
+      "bytes": 8703978,
+      "sha256": "9592a24fa1ddf428bb695075f7198ea6c760c2513c412c8da5465a1ff72d7248"
+    },
+    "04_render/shot_01/frame_0180.png": {
+      "bytes": 8498743,
+      "sha256": "55f8520a40bd1fd777f7c09edac97d38f6c4e8498e69222405e5bfb87bba74bb"
+    },
+    "04_render/shot_02/frame_0181.png": {
+      "bytes": 7989707,
+      "sha256": "dc72f9861df9a08d3477b7a6ea3b87bd7b51f046e70eed15e8e246ed9ab7da62"
+    },
+    "04_render/shot_02/frame_0420.png": {
+      "bytes": 9001885,
+      "sha256": "54629b464f8e7b9780b3df2ffee89716d957a7b2bfcabbfd8327d7c02d226f40"
+    },
+    "04_render/shot_03/frame_0421.png": {
+      "bytes": 8987263,
+      "sha256": "aa8bd808195a2bfeacfe421cb3b711d0b3662d37c6f4a146b9ab6270f8182b78"
+    },
+    "04_render/shot_03/frame_0720.png": {
+      "bytes": 9128595,
+      "sha256": "ae45c058d7827fa1ea1190aef8f82ff7741528544998c462f7c2552016080e69"
+    },
+    "04_render/shot_04/frame_0721.png": {
+      "bytes": 9349486,
+      "sha256": "321581a3012258c95230719402b748d3d08908cc436153dbc46be4704b87f05e"
+    },
+    "04_render/shot_04/frame_0900.png": {
+      "bytes": 9063537,
+      "sha256": "f22a5f9e53352b4ffc54b393fdfb4f784bd2574976d29ffbe3bd4284f256cdd5"
+    },
+    "03_cache/shot02_tealeaves_rb/tealeaves_rb_f350_420.abc": {
+      "bytes": 342000,
+      "sha256": "189dc4cfeafd78316fe8af7b5784f9373daa8c689279f2eba9bf1c30e7342cd4"
+    }
+  }
+}
