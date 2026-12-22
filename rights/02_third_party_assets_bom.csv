@@ -1,0 +1,11 @@
+﻿asset_path,asset_type,origin,author_or_source,license,commercial_and_ai_training_ok,notes
+01_project/tea_gift_box_commercial.blend,Blender 5.0.0 Scene & Rigs,100% Original,Delivering Creator,Full Transfer / Agreed Grant,Yes,"4 Scenes, 7 Armature rigs, Cycles AgX"
+02_assets/textures/tea_box_lid_*.png,2K Packaging Textures (4 files),100% Original Procedural,Delivering Creator (Python/PIL),Full Transfer / Agreed Grant,Yes,Fictional brand YUNLAN RESERVE TEA; coarse slub ramie-linen + roughness + gold foil mask
+02_assets/textures/tea_box_linen_*.png,2K Linen PBR Textures (2 files),100% Original Procedural,Delivering Creator (Python/NumPy),Full Transfer / Agreed Grant,Yes,Seamless synthetic coarse woven celadon ramie-linen
+02_assets/textures/tea_caddy_label_*.png,2K Xuan-Paper Label Textures (3 files),100% Original Procedural,Delivering Creator (Python/PIL),Full Transfer / Agreed Grant,Yes,Fictional brand YUNLAN OOLONG + misty ink hills
+02_assets/textures/rush_oat_*.png,2K Woven Rush Mat Textures (2 files),100% Original Procedural,Delivering Creator (Python/NumPy),Full Transfer / Agreed Grant,Yes,Synthetic woven tatami rush straw albedo & height maps
+03_cache/shot02_tealeaves_rb/*,Rigid Body Simulation Cache (Alembic),100% Original Baked,Blender 5.0.0 Bullet Solver,Full Transfer / Agreed Grant,Yes,36 rolled tea leaves falling into Gaiwan
+03_cache/shot03_fluid_pour/*,Mantaflow Liquid Cache (OpenVDB/BOBJ),100% Original Baked,Blender 5.0.0 Mantaflow,Full Transfer / Agreed Grant,Yes,Hot water stream pouring from kettle into Gaiwan
+03_cache/shot03_steam/* & shot04_steam/*,Mantaflow Gas Cache (OpenVDB),100% Original Baked,Blender 5.0.0 Mantaflow,Full Transfer / Agreed Grant,Yes,Delicate volumetric steam above brewed tea
+05_edit/tea_gift_box_vse_edit.blend,Blender 5.0.0 VSE Edit Project,100% Original,Delivering Creator,Full Transfer / Agreed Grant,Yes,Zero external paid NLE plugins or fonts
+06_audio/tea_ceremony_bgm_sfx.wav,48kHz Stereo BGM & Foley WAV,100% Original Procedural Synthesis,Delivering Creator (Python/NumPy),Full Transfer / Agreed Grant,Yes,Synthesized pentatonic chime/guqin bed & ceremony foley; zero third-party samples
